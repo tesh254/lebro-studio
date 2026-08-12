@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.output/
+.wrangler/
+.vinxi/
+*.log
+.DS_Store
+# Generated route tree — produced by the TanStack Start plugin on dev/build.
+src/routeTree.gen.ts
+# Generated Cloudflare binding types.
+worker-configuration.d.ts
+.dev.vars

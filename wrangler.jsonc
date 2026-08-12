@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lebro-studio",
+  "compatibility_date": "2025-09-02",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "@tanstack/react-start/server-entry",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    // Origin of the lebro studio backend the UI talks to. Point this at the
+    // address a `studio.Start(...)` process serves. Overridable per environment.
+    "LEBRO_STUDIO_API": "http://127.0.0.1:4111"
+  }
+}
