@@ -1,0 +1,51 @@
+wrangler.jsonc
+  s_d2bdb3fe98fc08::t_1a2d211a4101ad 4
+  s_d2bdb3fe98fc08::t_09d3f7d8f059db 1-3,5-15
+src/lib/api.ts
+  s_d2bdb3fe98fc08::t_84290fb8e02877 1-148
+src/router.tsx
+  s_d2bdb3fe98fc08::t_a48f0829399baf 4-7,17
+  s_d2bdb3fe98fc08::t_ae1610c518fd37 1-3,8-16,18-19
+src/routes/workflows.tsx
+  s_d2bdb3fe98fc08::t_11be5d9234d717 1-109
+src/routes/traces.tsx
+  s_d2bdb3fe98fc08::t_796666aef0fd50 1-117
+vite.config.ts
+  s_d2bdb3fe98fc08::t_b2d998073091aa 1-15
+src/routes/index.tsx
+  s_d2bdb3fe98fc08::t_87308e51e3b5a6 1-96
+README.md
+  s_d2bdb3fe98fc08::t_11ce606ee795a0 1-72
+src/styles.css
+  s_d2bdb3fe98fc08::t_5b219d98bc54ad 1-246
+src/routes/__root.tsx
+  s_d2bdb3fe98fc08::t_e56a41e1779892 1-70
+src/lib/useAsync.ts
+  s_d2bdb3fe98fc08::t_8ebf4aea92ae60 1-41
+src/lib/threads.ts
+  s_d2bdb3fe98fc08::t_c95ac8ca828304 1-39
+tsconfig.json
+  s_d2bdb3fe98fc08::t_7e00602b2094cc 1-19
+src/routes/threads.tsx
+  s_d2bdb3fe98fc08::t_f26d5161e4d836 1-108
+.gitignore
+  s_d2bdb3fe98fc08::t_6bf229918ec324 1-12
+package.json
+  s_d2bdb3fe98fc08::t_68d9ab3441b224 1-24,26,29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "afeec542459e34ba639505ce0cba372c3e2f1df1",
+  "prompts": {},
+  "sessions": {
+    "s_d2bdb3fe98fc08": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8e9446eb-2235-43df-a5fd-4fe0107eb2b9",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "tesh254 <ewachira254@gmail.com>"
+    }
+  }
+}
